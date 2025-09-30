@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Test</title>
+</head>
+<body>
+  <button id="testBtn">Click me</button>
+  <p id="output"></p>
+
+  <script>
+    document.getElementById('testBtn').addEventListener('click', () => {
+      document.getElementById('output').textContent = 'Button clicked!';
+    });
+  </script>
+</body>
+</html>
